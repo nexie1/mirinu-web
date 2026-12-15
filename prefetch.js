@@ -26,7 +26,7 @@
   petit script de web/index.html (test/prefetch_web_test.dart les compare).
 */
 (function () {
-  var MARQUE = '0.83.0-ae188e47';
+  var MARQUE = '0.83.1-5acd6547';
   var DELAI_SITE = 2000;
   var DELAI_APP = 10000;
   // 1 si la publication est une construction WebAssembly (posé par tool/web_install.sh) : le
