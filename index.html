@@ -32,7 +32,7 @@
     d'injection ne pourrait donc ni lancer de code ni envoyer la clé de
     synchro ailleurs qu'aux services listés dans connect-src.
   -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-bzc/dUVH5QXeVh4K56sh1/l65jA/7g6GJeaNJT1UJv8=' 'wasm-unsafe-eval' https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; img-src 'self' data: blob: https: https://upload.wikimedia.org https://thumb.wikimedia.org; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' blob: https://api.mirinu.ch https://fonts.gstatic.com https://image.tmdb.org https://cdn.mangaupdates.com https://static.tvmaze.com https://upload.wikimedia.org https://thumb.wikimedia.org https://accounts.google.com/gsi/; frame-src 'self' https://accounts.google.com/gsi/; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-bzc/dUVH5QXeVh4K56sh1/l65jA/7g6GJeaNJT1UJv8=' 'wasm-unsafe-eval' https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; img-src 'self' data: blob: https: https://upload.wikimedia.org https://thumb.wikimedia.org; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' blob: https://api.mirinu.ch https://fonts.gstatic.com https://api.themoviedb.org https://image.tmdb.org https://cdn.mangaupdates.com https://static.tvmaze.com https://upload.wikimedia.org https://thumb.wikimedia.org https://accounts.google.com/gsi/; frame-src 'self' https://accounts.google.com/gsi/; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <!--
     Connexions ouvertes pendant que l'app démarre : la poignée de main TLS
@@ -86,7 +86,7 @@
     partent d'abord. Les clics se lisent sur document (aucun gestionnaire en ligne : la CSP
     les refuse), donc les boutons marchent dès que la page est dessinée.
   -->
-  <meta name="mirinu-app" content="v/0.83.1-5acd6547/">
+  <meta name="mirinu-app" content="v/0.84.0-005e342b/">
   <script id="attente-js">(function(){
 var d=document,h=d.head,r=d.documentElement,K='mirinu.intro',neuf=0;
 try{var s=localStorage;if(s.getItem('flutter.dark_mode')==='false')r.className='clair';neuf=!Object.keys(s).some(function(k){return k.indexOf('flutter.')===0});if(neuf)s.removeItem(K)}catch(e){}
@@ -124,7 +124,7 @@ addEventListener('mirinu-intro-pret',fin)
   <link rel="preload" as="fetch" crossorigin="anonymous" href="fonts/Inter-Regular.woff2">
   <link rel="preload" as="fetch" crossorigin="anonymous" href="fonts/BricolageGrotesque-Bold.woff2">
   <link rel="preload" as="fetch" crossorigin="anonymous" href="fonts/Roboto-Regular.woff2">
-  <link rel="preload" as="fetch" crossorigin="anonymous" href="v/0.83.1-5acd6547/assets/fonts/MaterialIcons-Regular.otf">
+  <link rel="preload" as="fetch" crossorigin="anonymous" href="v/0.84.0-005e342b/assets/fonts/MaterialIcons-Regular.otf">
   <title>Mirinu</title>
   <link rel="manifest" href="manifest.json">
   <!--
@@ -233,7 +233,7 @@ addEventListener('mirinu-intro-pret',fin)
 </main>
   <!-- intro:fin -->
   <!--
-    You can customize the "flutter_bootstrap.js?v=0.83.1-5acd6547" script.
+    You can customize the "flutter_bootstrap.js?v=0.84.0-005e342b" script.
     This is useful to provide a custom configuration to the Flutter loader
     or to give the user feedback during the initialization process.
 
@@ -243,6 +243,6 @@ addEventListener('mirinu-intro-pret',fin)
   <!-- Avant l'app : Ctrl + molette et Ctrl + plus / moins zooment la
        page (voir le fichier). -->
   <script src="browser_zoom.js"></script>
-  <script src="flutter_bootstrap.js?v=0.83.1-5acd6547" async></script>
+  <script src="flutter_bootstrap.js?v=0.84.0-005e342b" async></script>
 </body>
 </html>
